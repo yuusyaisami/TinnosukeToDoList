@@ -25,4 +25,14 @@ It looks like this
 >If it doesn't work, there is usually a problem here  
 
 This project was created in Visual Studio C#.  
-Please let us know if an error occurs.  
+Please let us know if an error occurs.
+
+## コード量（LOC）
+
+2026-11-30時点の既定ブランチにあるGit管理下のソースファイルを `cloc 1.98` で集計しました。空行・コメント行、Markdown、設定・データ、ビルド出力は除外しています。生成C#はC#に合算しています。
+
+| 言語 | コード行数 |
+| --- | ---: |
+| C# | 1,503 |
+
+※LOCはコード行数であり、論理的な処理ステップ数とは異なります。
